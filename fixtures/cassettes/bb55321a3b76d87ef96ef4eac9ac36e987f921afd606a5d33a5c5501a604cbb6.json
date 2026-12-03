@@ -1,0 +1,14 @@
+{
+  "cache_key": "bb55321a3b76d87ef96ef4eac9ac36e987f921afd606a5d33a5c5501a604cbb6",
+  "slot": "V1",
+  "provider": "nvidia_v1_vision",
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "latency_ms": 3978,
+  "data": {
+    "legal_name": "DEMO - Sliced Invoices",
+    "account_number_or_iban": "1234 1234",
+    "ifsc_or_routing_or_bic": "4321 432",
+    "tax_id": null,
+    "document_date": "January 25, 2016"
+  }
+}

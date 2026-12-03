@@ -1,0 +1,1805 @@
+{
+  "count": 300,
+  "pairs": [
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Kaveri Precision Tooling Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Sahyadri Bearings Pvt Ltd",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Narmada Polymers Limited Liability Partnership",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Godavari Packaging P. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Meridian Praezisionsteile GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Neckar Antriebstechnik G.m.b.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Mueller Maschinenbau GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Spree Elektronik Unternehmergesellschaft",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Orion Freight Solutions Incorporated",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Cascade Timber Millwork Inc",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Hydraulics Limited Liability Company",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Cedar Ridge Supply L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Hooghly Marine and Logistics Private Limited",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Tapti Industrial Valves Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Chambal Logistics Services L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "KAVERI PRECISION TOOLING PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "SAHYADRI BEARINGS PVT LTD",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "NARMADA POLYMERS LIMITED LIABILITY PARTNERSHIP",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "GODAVARI PACKAGING P. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "MERIDIAN PRAEZISIONSTEILE GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "NECKAR ANTRIEBSTECHNIK G.M.B.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "MUELLER MASCHINENBAU GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "SPREE ELEKTRONIK UNTERNEHMERGESELLSCHAFT",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "ORION FREIGHT SOLUTIONS INCORPORATED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "CASCADE TIMBER MILLWORK INC",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "BLUE RIDGE HYDRAULICS LIMITED LIABILITY COMPANY",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "CEDAR RIDGE SUPPLY L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "HOOGHLY MARINE AND LOGISTICS PRIVATE LIMITED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "TAPTI INDUSTRIAL VALVES PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "CHAMBAL LOGISTICS SERVICES L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Kaveri Precision Tooling Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Sahyadri Bearings Pvt Ltd",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Narmada Polymers Limited Liability Partnership",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Godavari Packaging P. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Meridian Praezisionsteile GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Neckar Antriebstechnik G.m.b.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Mueller Maschinenbau GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Spree Elektronik Unternehmergesellschaft",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Orion Freight Solutions Incorporated",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Cascade Timber Millwork Inc",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Hydraulics Limited Liability Company",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Cedar Ridge Supply L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Hooghly Marine and Logistics Private Limited",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Tapti Industrial Valves Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Chambal Logistics Services L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "KAVERI PRECISION TOOLING PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "SAHYADRI BEARINGS PVT LTD",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "NARMADA POLYMERS LIMITED LIABILITY PARTNERSHIP",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "GODAVARI PACKAGING P. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "MERIDIAN PRAEZISIONSTEILE GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "NECKAR ANTRIEBSTECHNIK G.M.B.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "MUELLER MASCHINENBAU GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "SPREE ELEKTRONIK UNTERNEHMERGESELLSCHAFT",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "ORION FREIGHT SOLUTIONS INCORPORATED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "CASCADE TIMBER MILLWORK INC",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "BLUE RIDGE HYDRAULICS LIMITED LIABILITY COMPANY",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "CEDAR RIDGE SUPPLY L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "HOOGHLY MARINE AND LOGISTICS PRIVATE LIMITED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "TAPTI INDUSTRIAL VALVES PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "CHAMBAL LOGISTICS SERVICES L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Kaveri Precision Tooling Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Sahyadri Bearings Pvt Ltd",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Narmada Polymers Limited Liability Partnership",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Godavari Packaging P. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Meridian Praezisionsteile GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Neckar Antriebstechnik G.m.b.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Mueller Maschinenbau GmbH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Spree Elektronik Unternehmergesellschaft",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Orion Freight Solutions Incorporated",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Cascade Timber Millwork Inc",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Hydraulics Limited Liability Company",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Cedar Ridge Supply L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Hooghly Marine and Logistics Private Limited",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Tapti Industrial Valves Pvt. Ltd.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Chambal Logistics Services L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "KAVERI PRECISION TOOLING PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "SAHYADRI BEARINGS PVT LTD",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "NARMADA POLYMERS LIMITED LIABILITY PARTNERSHIP",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "GODAVARI PACKAGING P. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "MERIDIAN PRAEZISIONSTEILE GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "NECKAR ANTRIEBSTECHNIK G.M.B.H.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "MUELLER MASCHINENBAU GMBH",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "SPREE ELEKTRONIK UNTERNEHMERGESELLSCHAFT",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "ORION FREIGHT SOLUTIONS INCORPORATED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "CASCADE TIMBER MILLWORK INC",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "BLUE RIDGE HYDRAULICS LIMITED LIABILITY COMPANY",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "CEDAR RIDGE SUPPLY L.L.C.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "HOOGHLY MARINE AND LOGISTICS PRIVATE LIMITED",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "TAPTI INDUSTRIAL VALVES PVT. LTD.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "CHAMBAL LOGISTICS SERVICES L.L.P.",
+      "label": "same",
+      "category": "benign_variation"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kaveri Precision Components Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Zenith Trading Co",
+      "name_b": "Zenith Traders LLP",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Sahyadri Bearings Pvt Ltd",
+      "name_b": "Sahyadri Industrial Bearings Pvt Ltd",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc",
+      "name_b": "Cascade Timberworks Inc",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Blue Ridge Fluid Systems LLC",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Rheinland Sensorik GmbH",
+      "name_b": "Rheinland Sensorik & Technik GmbH",
+      "label": "same",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Isar Feinmechanik GmbH",
+      "name_b": "Isar Mechanik GmbH",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Redwood Precision Optics Inc",
+      "name_b": "Redwood Optical Systems Inc",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Vaigai Textile Components Pvt Ltd",
+      "name_b": "Vaigai Textiles Pvt Ltd",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Elbe Maschinenbau AG",
+      "name_b": "Elbe Anlagenbau AG",
+      "label": "different",
+      "category": "borderline"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc",
+      "name_b": "Orion Express",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Brandt Holdings Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kavery Trading Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sunrise Landscaping",
+      "name_b": "Sunset Landscaping Services",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Great Lakes Tool & Die Corp",
+      "name_b": "Great Lakes Logistics LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Godavari Packaging Pvt Ltd",
+      "name_b": "Godavari Traders LLP",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mahanadi Electricals Pvt Ltd",
+      "name_b": "Mahanadi Power & Coal Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sonoran Solar Fabrication LLC",
+      "name_b": "Sonoran Desert Metals LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Chesapeake Marine Fittings LLC",
+      "name_b": "Chesapeake Bay Imports Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Schwarzwald Optik GmbH",
+      "name_b": "Schwarzwald Holzhandel GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mainfranken Metallguss GmbH",
+      "name_b": "Mainfranken Bau GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Yamuna Precision Gears Pvt Ltd",
+      "name_b": "Yamuna Auto Spares Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Satluj Auto Ancillaries Pvt Ltd",
+      "name_b": "Satluj Agro Exports Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Heartland Grain Equipment Inc",
+      "name_b": "Heartland Transport Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Allegheny Steel Fasteners Corp",
+      "name_b": "Allegheny Valley Mining Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc",
+      "name_b": "Orion Express",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Brandt Holdings Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kavery Trading Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sunrise Landscaping",
+      "name_b": "Sunset Landscaping Services",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Great Lakes Tool & Die Corp",
+      "name_b": "Great Lakes Logistics LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Godavari Packaging Pvt Ltd",
+      "name_b": "Godavari Traders LLP",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mahanadi Electricals Pvt Ltd",
+      "name_b": "Mahanadi Power & Coal Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sonoran Solar Fabrication LLC",
+      "name_b": "Sonoran Desert Metals LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Chesapeake Marine Fittings LLC",
+      "name_b": "Chesapeake Bay Imports Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Schwarzwald Optik GmbH",
+      "name_b": "Schwarzwald Holzhandel GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mainfranken Metallguss GmbH",
+      "name_b": "Mainfranken Bau GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Yamuna Precision Gears Pvt Ltd",
+      "name_b": "Yamuna Auto Spares Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Satluj Auto Ancillaries Pvt Ltd",
+      "name_b": "Satluj Agro Exports Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Heartland Grain Equipment Inc",
+      "name_b": "Heartland Transport Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Allegheny Steel Fasteners Corp",
+      "name_b": "Allegheny Valley Mining Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc",
+      "name_b": "Orion Express",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Brandt Holdings Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kavery Trading Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sunrise Landscaping",
+      "name_b": "Sunset Landscaping Services",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Great Lakes Tool & Die Corp",
+      "name_b": "Great Lakes Logistics LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Godavari Packaging Pvt Ltd",
+      "name_b": "Godavari Traders LLP",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mahanadi Electricals Pvt Ltd",
+      "name_b": "Mahanadi Power & Coal Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sonoran Solar Fabrication LLC",
+      "name_b": "Sonoran Desert Metals LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Chesapeake Marine Fittings LLC",
+      "name_b": "Chesapeake Bay Imports Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Schwarzwald Optik GmbH",
+      "name_b": "Schwarzwald Holzhandel GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mainfranken Metallguss GmbH",
+      "name_b": "Mainfranken Bau GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Yamuna Precision Gears Pvt Ltd",
+      "name_b": "Yamuna Auto Spares Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Satluj Auto Ancillaries Pvt Ltd",
+      "name_b": "Satluj Agro Exports Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Heartland Grain Equipment Inc",
+      "name_b": "Heartland Transport Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Allegheny Steel Fasteners Corp",
+      "name_b": "Allegheny Valley Mining Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc",
+      "name_b": "Orion Express",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Brandt Holdings Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kavery Trading Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sunrise Landscaping",
+      "name_b": "Sunset Landscaping Services",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Great Lakes Tool & Die Corp",
+      "name_b": "Great Lakes Logistics LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Godavari Packaging Pvt Ltd",
+      "name_b": "Godavari Traders LLP",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mahanadi Electricals Pvt Ltd",
+      "name_b": "Mahanadi Power & Coal Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sonoran Solar Fabrication LLC",
+      "name_b": "Sonoran Desert Metals LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Chesapeake Marine Fittings LLC",
+      "name_b": "Chesapeake Bay Imports Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Schwarzwald Optik GmbH",
+      "name_b": "Schwarzwald Holzhandel GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mainfranken Metallguss GmbH",
+      "name_b": "Mainfranken Bau GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Yamuna Precision Gears Pvt Ltd",
+      "name_b": "Yamuna Auto Spares Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Satluj Auto Ancillaries Pvt Ltd",
+      "name_b": "Satluj Agro Exports Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Heartland Grain Equipment Inc",
+      "name_b": "Heartland Transport Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Allegheny Steel Fasteners Corp",
+      "name_b": "Allegheny Valley Mining Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc",
+      "name_b": "Orion Express",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Brandt Holdings Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Pvt Ltd",
+      "name_b": "Kavery Trading Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sunrise Landscaping",
+      "name_b": "Sunset Landscaping Services",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Great Lakes Tool & Die Corp",
+      "name_b": "Great Lakes Logistics LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Godavari Packaging Pvt Ltd",
+      "name_b": "Godavari Traders LLP",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mahanadi Electricals Pvt Ltd",
+      "name_b": "Mahanadi Power & Coal Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Sonoran Solar Fabrication LLC",
+      "name_b": "Sonoran Desert Metals LLC",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Chesapeake Marine Fittings LLC",
+      "name_b": "Chesapeake Bay Imports Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Schwarzwald Optik GmbH",
+      "name_b": "Schwarzwald Holzhandel GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Mainfranken Metallguss GmbH",
+      "name_b": "Mainfranken Bau GmbH",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Yamuna Precision Gears Pvt Ltd",
+      "name_b": "Yamuna Auto Spares Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Satluj Auto Ancillaries Pvt Ltd",
+      "name_b": "Satluj Agro Exports Pvt Ltd",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Heartland Grain Equipment Inc",
+      "name_b": "Heartland Transport Inc",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Allegheny Steel Fasteners Corp",
+      "name_b": "Allegheny Valley Mining Corp",
+      "label": "different",
+      "category": "hostile_near_miss"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Neckar Antriebstechnik GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Müller Maschinenbau GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Spree Elektronik UG",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Orion Freight Solutions Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Cascade Timber Millwork Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Blue Ridge Hydraulics LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Cedar Ridge Supply LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Hooghly Marine & Logistics Pvt Ltd",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Tapti Industrial Valves Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Chambal Logistics Services LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Kaveri Precision Tooling Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Sahyadri Bearings Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Narmada Polymers LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Godavari Packaging Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Meridian Präzisionsteile GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Neckar Antriebstechnik GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Müller Maschinenbau GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Spree Elektronik UG",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Orion Freight Solutions Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Cascade Timber Millwork Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Blue Ridge Hydraulics LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Cedar Ridge Supply LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Hooghly Marine & Logistics Pvt Ltd",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Tapti Industrial Valves Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Chambal Logistics Services LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Kaveri Precision Tooling Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Sahyadri Bearings Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Narmada Polymers LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Godavari Packaging Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Meridian Präzisionsteile GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Neckar Antriebstechnik GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Müller Maschinenbau GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Spree Elektronik UG",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Orion Freight Solutions Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Cascade Timber Millwork Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Blue Ridge Hydraulics LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Cedar Ridge Supply LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Hooghly Marine & Logistics Pvt Ltd",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Tapti Industrial Valves Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Chambal Logistics Services LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Kaveri Precision Tooling Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Sahyadri Bearings Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Narmada Polymers LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Godavari Packaging Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Meridian Präzisionsteile GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Neckar Antriebstechnik GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Müller Maschinenbau GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Spree Elektronik UG",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Orion Freight Solutions Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Cascade Timber Millwork Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Blue Ridge Hydraulics LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Cedar Ridge Supply LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Hooghly Marine & Logistics Pvt Ltd",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Tapti Industrial Valves Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Chambal Logistics Services LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Kaveri Precision Tooling Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Sahyadri Bearings Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Narmada Polymers LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Godavari Packaging Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Meridian Präzisionsteile GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Kaveri Precision Tooling Private Limited",
+      "name_b": "Neckar Antriebstechnik GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Sahyadri Bearings Private Limited",
+      "name_b": "Müller Maschinenbau GmbH",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Narmada Polymers LLP",
+      "name_b": "Spree Elektronik UG",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Godavari Packaging Private Limited",
+      "name_b": "Orion Freight Solutions Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Meridian Präzisionsteile GmbH",
+      "name_b": "Cascade Timber Millwork Inc.",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Neckar Antriebstechnik GmbH",
+      "name_b": "Blue Ridge Hydraulics LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Müller Maschinenbau GmbH",
+      "name_b": "Cedar Ridge Supply LLC",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Spree Elektronik UG",
+      "name_b": "Hooghly Marine & Logistics Pvt Ltd",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Orion Freight Solutions Inc.",
+      "name_b": "Tapti Industrial Valves Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cascade Timber Millwork Inc.",
+      "name_b": "Chambal Logistics Services LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Blue Ridge Hydraulics LLC",
+      "name_b": "Kaveri Precision Tooling Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Cedar Ridge Supply LLC",
+      "name_b": "Sahyadri Bearings Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Hooghly Marine & Logistics Pvt Ltd",
+      "name_b": "Narmada Polymers LLP",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Tapti Industrial Valves Private Limited",
+      "name_b": "Godavari Packaging Private Limited",
+      "label": "different",
+      "category": "different"
+    },
+    {
+      "name_a": "Chambal Logistics Services LLP",
+      "name_b": "Meridian Präzisionsteile GmbH",
+      "label": "different",
+      "category": "different"
+    }
+  ]
+}

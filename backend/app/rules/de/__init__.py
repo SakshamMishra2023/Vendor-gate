@@ -1,0 +1,1 @@
+"""Germany / EU jurisdiction rules."""

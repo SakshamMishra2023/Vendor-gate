@@ -1,0 +1,149 @@
+# VendorGate LLM Capability Slots & Provider Pool
+# No API keys live in this file; keys are read from .env via api_key_env.
+# Verified against live provider endpoints on 2026-11-30.
+# Model-family separation:
+#   - Google (gemini_v1_primary): V1 primary & T1 fallback
+#   - NVIDIA NIM (nvidia_*): Q1 independent verifier & V1 fallback (different family from Google)
+#   - Groq (groq_*): T1 judge & W1 writer (Qwen / OpenAI-OSS families, distinct from Google & NVIDIA)
+#   - gemini_dev_gen: DEV-TIME ONLY (synthetic fixture generation; never used at runtime)
+
+slots:
+  V1:
+    timeout_s: 15.0
+    hedge_after_ms: 6000
+    schema_required: true
+    providers: [nvidia_v1_vision, gemini_v1_primary, gemini_v1_lite]
+  Q1:
+    timeout_s: 15.0
+    schema_required: true
+    providers: [nvidia_v1_vision, nvidia_q1_omni]
+  T1:
+    timeout_s: 10.0
+    hedge_after_ms: 3500
+    schema_required: true
+    providers: [groq_t1_qwen, groq_t1_oss120, nvidia_t1_mistral, nvidia_t1_bolt, gemini_v1_primary]
+  W1:
+    timeout_s: 10.0
+    schema_required: true
+    providers: [groq_w1_writer, groq_t1_qwen, gemini_v1_primary]
+    fallback: template
+  A1:
+    timeout_s: 20.0
+    schema_required: true
+    providers: [gemini_dev_gen]
+
+providers:
+  gemini_v1_primary:
+    adapter: gemini_native
+    family: google
+    base_url: "https://generativelanguage.googleapis.com/v1beta"
+    model: "gemini-3-flash-preview"
+    api_key_env: "GEMINI_API_KEY_1"
+    vision: true
+    rpm: 5
+    dev_only: false
+    notes: "Free tier Google AI Studio (key #1, measured ~5-10 RPM); synthetic data only"
+
+  gemini_v1_lite:
+    adapter: gemini_native
+    family: google
+    base_url: "https://generativelanguage.googleapis.com/v1beta"
+    model: "gemini-flash-lite-latest"
+    api_key_env: "GEMINI_API_KEY_1"
+    vision: true
+    rpm: 15
+    dev_only: false
+    notes: "Google AI Studio light fallback (key #1)"
+
+  gemini_dev_gen:
+    adapter: gemini_native
+    family: google
+    base_url: "https://generativelanguage.googleapis.com/v1beta"
+    model: "gemini-3-flash-preview"
+    api_key_env: "GEMINI_API_KEY_2"
+    vision: true
+    rpm: 15
+    dev_only: true
+    notes: "Dev-time ONLY synthetic document/layout generation (key #2)"
+
+  nvidia_v1_vision:
+    adapter: openai_compat
+    family: nvidia_nemotron
+    base_url: "https://integrate.api.nvidia.com/v1"
+    model: "nvidia/nemotron-3.5-super-vl-120b-a12b"
+    api_key_env: "NVIDIA_API_KEY"
+    vision: true
+    rpm: 40
+    dev_only: false
+    notes: "NVIDIA NIM free dev tier (~40 RPM); Q1 independent verifier & V1 fallback"
+
+  nvidia_q1_omni:
+    adapter: openai_compat
+    family: nvidia_nemotron
+    base_url: "https://integrate.api.nvidia.com/v1"
+    model: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+    api_key_env: "NVIDIA_API_KEY"
+    vision: true
+    rpm: 40
+    dev_only: false
+    notes: "NVIDIA NIM secondary vision/omni verifier"
+
+  nvidia_t1_bolt:
+    adapter: openai_compat
+    family: nvidia_nemotron
+    base_url: "https://integrate.api.nvidia.com/v1"
+    model: "nvidia/nemotron-3.5-bolt-e4b"
+    api_key_env: "NVIDIA_API_KEY"
+    vision: false
+    rpm: 40
+    dev_only: false
+    notes: "NVIDIA NIM fast text model; also used dev-time for Family B name-pair labeling"
+
+  nvidia_t1_mistral:
+    adapter: openai_compat
+    family: mistral
+    base_url: "https://integrate.api.nvidia.com/v1"
+    model: "mistralai/mistral-large-4-1t-a52b"
+    api_key_env: "NVIDIA_API_KEY"
+    vision: false
+    rpm: 40
+    dev_only: false
+    notes: "Mistral Large on NVIDIA NIM (~40 RPM)"
+
+  groq_t1_qwen:
+    adapter: openai_compat
+    family: qwen
+    base_url: "https://api.groq.com/openai/v1"
+    model: "qwen/qwen3.8-27b"
+    api_key_env: "GROQ_API_KEY"
+    vision: false
+    rpm: 30
+    dev_only: false
+    notes: "Groq free tier (~30 RPM); T1 primary structured reasoner"
+
+  groq_t1_oss120:
+    adapter: openai_compat
+    family: openai_oss
+    base_url: "https://api.groq.com/openai/v1"
+    model: "openai/gpt-oss-120b"
+    api_key_env: "GROQ_API_KEY"
+    vision: false
+    rpm: 30
+    dev_only: false
+    notes: "Groq free tier (~30 RPM); T1 secondary reasoner"
+
+  groq_w1_writer:
+    adapter: openai_compat
+    family: openai_oss
+    base_url: "https://api.groq.com/openai/v1"
+    model: "openai/gpt-oss-20b"
+    api_key_env: "GROQ_API_KEY"
+    vision: false
+    rpm: 30
+    dev_only: false
+    notes: "Groq free tier (~30 RPM); fast W1 email writer"
+
+breaker:
+  failures: 3
+  window_s: 60
+  cooldown_s: 30

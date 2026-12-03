@@ -1,0 +1,11 @@
+{
+  "status": "PENDING",
+  "internal_status": "PENDING",
+  "route": "vendor",
+  "required_reason_codes": [
+    "R-US-003"
+  ],
+  "forbidden_words": [
+    "fraud"
+  ]
+}

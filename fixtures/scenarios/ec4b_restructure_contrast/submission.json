@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind India Pvt Ltd",
+  "entity": {
+    "legal_name": "Aravalli Engineering LLP",
+    "entity_type": "llp",
+    "country": "IN",
+    "registered_address": {
+      "line1": "Plot 99 Sitapura",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "postal_code": "302022",
+      "country": "IN"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "GSTIN",
+      "value": "08AABFA9912C1ZS"
+    },
+    {
+      "scheme": "PAN",
+      "value": "AABFA9912C"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Aravalli Engineering LLP",
+    "bank_name": "SBI",
+    "account_number_or_iban": "550022118833",
+    "national_code": "SBIN0000656",
+    "bank_country": "IN",
+    "currency": "INR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "S. C. Sharma",
+      "phone": "+919829114455"
+    },
+    "ap_contact": {
+      "email": "accounts@aravallieng.example"
+    }
+  }
+}

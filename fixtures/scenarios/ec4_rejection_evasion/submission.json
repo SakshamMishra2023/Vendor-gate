@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind India Pvt Ltd",
+  "entity": {
+    "legal_name": "Zenith Traders LLP",
+    "entity_type": "llp",
+    "country": "IN",
+    "registered_address": {
+      "line1": "99 Link Road",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "postal_code": "400053",
+      "country": "IN"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "GSTIN",
+      "value": "27AABFZ8821K1ZO"
+    },
+    {
+      "scheme": "PAN",
+      "value": "AABFZ8821K"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Zenith Traders LLP",
+    "bank_name": "HDFC Bank",
+    "account_number_or_iban": "9182-7364-5501",
+    "national_code": "HDFC0000123",
+    "bank_country": "IN",
+    "currency": "INR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "R. K. Menon",
+      "phone": "+919820112233"
+    },
+    "ap_contact": {
+      "email": "billing@zenithtradersllp.example"
+    }
+  }
+}

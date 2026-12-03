@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind Germany GmbH",
+  "entity": {
+    "legal_name": "Donau Sensorik GmbH",
+    "entity_type": "company",
+    "country": "DE",
+    "incorporation_number": "Amtsgericht M\u00fcnchen HRB 245910",
+    "registered_address": {
+      "line1": "Maximilianstr. 20",
+      "city": "M\u00fcnchen",
+      "state": "BY",
+      "postal_code": "80539",
+      "country": "DE"
+    },
+    "website": "https://donausensorik.example"
+  },
+  "tax": [
+    {
+      "scheme": "VAT_ID",
+      "value": "DE812345673"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Donau Sensorik GmbH",
+    "bank_name": "Commerzbank",
+    "account_number_or_iban": "DE35370400440532013099",
+    "swift_bic": "COBADEFFXXX",
+    "bank_country": "DE",
+    "currency": "EUR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Lukas Weber",
+      "phone": "+49891234567"
+    },
+    "ap_contact": {
+      "email": "buchhaltung@donausensorik.example"
+    }
+  }
+}

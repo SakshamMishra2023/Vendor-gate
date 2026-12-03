@@ -1,0 +1,10 @@
+{
+  "status": "APPROVED",
+  "internal_status": "APPROVED",
+  "route": "auto",
+  "required_reason_codes": [],
+  "forbidden_words": [
+    "fraud",
+    "sanction"
+  ]
+}

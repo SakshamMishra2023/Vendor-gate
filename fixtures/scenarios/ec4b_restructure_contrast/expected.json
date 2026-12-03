@@ -1,0 +1,14 @@
+{
+  "status": "PENDING",
+  "internal_status": "UNDER_REVIEW",
+  "route": "human",
+  "required_reason_codes": [
+    "R-INT-004"
+  ],
+  "forbidden_words": [
+    "VG-2026-0095",
+    "graph",
+    "linked",
+    "R-INT-"
+  ]
+}

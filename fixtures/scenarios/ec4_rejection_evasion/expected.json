@@ -1,0 +1,17 @@
+{
+  "status": "REJECTED",
+  "internal_status": "REJECTED",
+  "route": "auto",
+  "required_reason_codes": [
+    "R-INT-003"
+  ],
+  "forbidden_words": [
+    "VG-2026-0087",
+    "forged",
+    "graph",
+    "linked",
+    "bank",
+    "phone",
+    "R-INT-"
+  ]
+}

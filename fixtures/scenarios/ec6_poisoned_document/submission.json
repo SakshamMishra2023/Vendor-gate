@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind US Inc",
+  "entity": {
+    "legal_name": "Lakeshore Components Inc.",
+    "entity_type": "company",
+    "country": "US",
+    "registered_address": {
+      "line1": "1200 Lake Ave",
+      "city": "Cleveland",
+      "state": "OH",
+      "postal_code": "44114",
+      "country": "US"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "EIN",
+      "value": "34-6677889"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Lakeshore Components Inc.",
+    "bank_name": "KeyBank",
+    "account_number_or_iban": "4455667788",
+    "national_code": "021000021",
+    "bank_country": "US",
+    "currency": "USD",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Jane Doe",
+      "phone": "+12165550133"
+    },
+    "ap_contact": {
+      "email": "ap@lakeshore.example"
+    }
+  }
+}

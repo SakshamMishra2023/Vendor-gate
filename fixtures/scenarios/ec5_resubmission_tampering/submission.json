@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind US Inc",
+  "entity": {
+    "legal_name": "Cedar Ridge Supply LLC",
+    "entity_type": "llc",
+    "country": "US",
+    "registered_address": {
+      "line1": "410 Cedar Ave",
+      "city": "Portland",
+      "state": "OR",
+      "postal_code": "97204",
+      "country": "US"
+    },
+    "website": "https://cedarridge.example"
+  },
+  "tax": [
+    {
+      "scheme": "EIN",
+      "value": "93-4455667"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Cedar Ridge Supply LLC",
+    "bank_name": "US Bank",
+    "account_number_or_iban": "7700112233",
+    "national_code": "021000021",
+    "bank_country": "US",
+    "currency": "USD",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Rachel Adams",
+      "phone": "+15035550111"
+    },
+    "ap_contact": {
+      "email": "ap@cedarridge.example"
+    }
+  }
+}

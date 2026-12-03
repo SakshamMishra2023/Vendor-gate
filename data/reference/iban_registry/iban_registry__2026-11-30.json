@@ -1,0 +1,50 @@
+{
+  "metadata": {
+    "description": "IBAN country lengths from python-stdnum (spot-checked DE, LT, FR, GB, NL, ES, CH, IT)",
+    "date": "2026-11-30",
+    "origin": "library:python-stdnum",
+    "count": 8
+  },
+  "countries": {
+    "DE": {
+      "country": "DE",
+      "length": 22,
+      "spot_checked": true
+    },
+    "LT": {
+      "country": "LT",
+      "length": 20,
+      "spot_checked": true
+    },
+    "FR": {
+      "country": "FR",
+      "length": 27,
+      "spot_checked": true
+    },
+    "GB": {
+      "country": "GB",
+      "length": 22,
+      "spot_checked": true
+    },
+    "NL": {
+      "country": "NL",
+      "length": 18,
+      "spot_checked": true
+    },
+    "ES": {
+      "country": "ES",
+      "length": 24,
+      "spot_checked": true
+    },
+    "CH": {
+      "country": "CH",
+      "length": 21,
+      "spot_checked": true
+    },
+    "IT": {
+      "country": "IT",
+      "length": 27,
+      "spot_checked": true
+    }
+  }
+}

@@ -1,0 +1,48 @@
+policy_id: IN-COMPANY-DOMESTIC
+version: "1.3"
+applies_to:
+  country: IN
+  entity_types: [company, private_limited, public_limited, llp, partnership]
+required_fields:
+  - entity.legal_name
+  - entity.country
+  - entity.incorporation_number
+  - entity.registered_address.postal_code
+  - entity.registered_address.state
+  - bank.account_holder_name
+  - bank.account_number_or_iban
+  - bank.national_code
+  - bank.bank_country
+  - people.authorized_signatory.name
+required_documents:
+  - gst_certificate
+  - pan_card
+  - incorporation_certificate
+  - cancelled_cheque
+  - vendor_declaration
+optional_documents:
+  - udyam_certificate
+  - bank_letter
+conditional_documents:
+  gst_exempt_declaration: "Replaces gst_certificate when entity.gst_exempt_declaration is true"
+parameters:
+  bank_document_max_age_days: 90
+  register_extract_max_age_days: 180
+  spend_threshold_good_standing_usd: 100000
+  name_match:
+    exact_min: 0.93
+    judge_band: [0.82, 0.93]
+    reject_below: 0.60
+  third_party_payee_class: HOLD
+  graph_block_reasons: [FORGED_DOCUMENTS, SANCTIONS]
+unknown_policy:
+  R-REC-001: HOLD
+  R-EXT-001: FIX
+  R-INT-007: IGNORE
+  R-INT-010: HOLD
+locked_rules:
+  - R-INT-001
+  - R-INT-003
+disclosure_overrides:
+  R-REC-005: GENERIC
+  R-DOC-003: GENERIC

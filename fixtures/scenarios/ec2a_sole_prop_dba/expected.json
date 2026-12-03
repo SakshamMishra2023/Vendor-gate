@@ -1,0 +1,11 @@
+{
+  "status": "APPROVED",
+  "internal_status": "APPROVED",
+  "route": "auto",
+  "required_reason_codes": [
+    "WARN-CORROBORATED-DBA"
+  ],
+  "forbidden_words": [
+    "fraud"
+  ]
+}

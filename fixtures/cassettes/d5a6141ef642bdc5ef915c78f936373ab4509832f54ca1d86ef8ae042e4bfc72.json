@@ -1,0 +1,14 @@
+{
+  "cache_key": "d5a6141ef642bdc5ef915c78f936373ab4509832f54ca1d86ef8ae042e4bfc72",
+  "slot": "V1",
+  "provider": "gemini_v1_lite",
+  "model": "gemini-flash-lite-latest",
+  "latency_ms": 1263,
+  "data": {
+    "legal_name": "Apex Cloud Systems LLC",
+    "account_number_or_iban": "9876543210",
+    "ifsc_or_routing_or_bic": "021000021",
+    "tax_id": "12-3456789",
+    "document_date": "November 20, 2026"
+  }
+}

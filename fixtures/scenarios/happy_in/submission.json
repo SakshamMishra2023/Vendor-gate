@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind India Pvt Ltd",
+  "entity": {
+    "legal_name": "Kaveri Precision Tooling Private Limited",
+    "entity_type": "company",
+    "country": "IN",
+    "incorporation_number": "U29299MH2014PTC123456",
+    "registered_address": {
+      "line1": "Plot 12 Bhosari MIDC",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "411019",
+      "country": "IN"
+    },
+    "website": "https://kaveriprecision.example"
+  },
+  "tax": [
+    {
+      "scheme": "GSTIN",
+      "value": "27AABCK1234F1ZZ"
+    },
+    {
+      "scheme": "PAN",
+      "value": "AABCK1234F"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Kaveri Precision Tooling Private Limited",
+    "bank_name": "HDFC Bank",
+    "account_number_or_iban": "771234569901",
+    "national_code": "HDFC0000123",
+    "bank_country": "IN",
+    "currency": "INR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Anil Deshmukh",
+      "phone": "+919822001100"
+    },
+    "ap_contact": {
+      "email": "accounts@kaveriprecision.example"
+    }
+  }
+}

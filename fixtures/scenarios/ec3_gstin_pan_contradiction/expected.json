@@ -1,0 +1,15 @@
+{
+  "status": "PENDING",
+  "internal_status": "PENDING",
+  "route": "vendor",
+  "required_reason_codes": [
+    "R-IN-002",
+    "R-IN-003"
+  ],
+  "forbidden_words": [
+    "27AABPK1234F1Z8",
+    "AABCK1234F",
+    "AABPK1234F",
+    "fraud"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind US Inc",
+  "entity": {
+    "legal_name": "Sierra Timber Millwork Inc.",
+    "entity_type": "company",
+    "country": "US",
+    "registered_address": {
+      "line1": "100 Pine St",
+      "city": "Seattle",
+      "state": "WA",
+      "postal_code": "98101",
+      "country": "US"
+    },
+    "website": "https://sierratimber.example"
+  },
+  "tax": [
+    {
+      "scheme": "EIN",
+      "value": "45-9988771"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Sierra Timber Millwork Inc.",
+    "bank_name": "Chase",
+    "account_number_or_iban": "660011223344",
+    "national_code": "021000021",
+    "bank_country": "US",
+    "currency": "USD",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Claire Bennett",
+      "phone": "+12065559901"
+    },
+    "ap_contact": {
+      "email": "ap@sierratimber.example"
+    }
+  }
+}

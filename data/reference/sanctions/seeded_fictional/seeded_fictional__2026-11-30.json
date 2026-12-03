@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "description": "Seeded clearly fictional watchlist entries for VendorGate sanctions demos and tests",
+    "date": "2026-11-30",
+    "origin": "generated",
+    "contains_personal_data": false
+  },
+  "entries": [
+    {
+      "id": "FICT-WL-001",
+      "name": "Boreal Crimson Logistics Ltd",
+      "aliases": ["Boreal Crimson Freight", "BCL Export Group"],
+      "country": "CY",
+      "identifiers": [{"scheme": "VAT_ID", "value": "DE999888771"}],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    },
+    {
+      "id": "FICT-WL-002",
+      "name": "Kestrel Meridian Trading Co",
+      "aliases": ["Kestrel Meridian", "KMT Holdings"],
+      "country": "AE",
+      "identifiers": [{"scheme": "EIN", "value": "98-7654321"}],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    },
+    {
+      "id": "FICT-WL-003",
+      "name": "Vanguard Obsidian Metals Private Limited",
+      "aliases": ["Obsidian Metals Pvt Ltd", "VOM Alloys"],
+      "country": "IN",
+      "identifiers": [{"scheme": "PAN", "value": "AAACV9999Z"}],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    },
+    {
+      "id": "FICT-WL-004",
+      "name": "Vikramaditya R. Deshmukh",
+      "aliases": ["V. R. Deshmukh"],
+      "country": "IN",
+      "identifiers": [],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    },
+    {
+      "id": "FICT-WL-005",
+      "name": "Aurelia Phantom Supply LLC",
+      "aliases": ["Aurelia Supply", "Phantom Supply Group"],
+      "country": "US",
+      "identifiers": [{"scheme": "EIN", "value": "99-1122334"}],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    },
+    {
+      "id": "FICT-WL-006",
+      "name": "Nordlicht Schatten Handel GmbH",
+      "aliases": ["Nordlicht Handel"],
+      "country": "DE",
+      "identifiers": [{"scheme": "VAT_ID", "value": "DE888777665"}],
+      "program": "FICTIONAL-DEMO-SANCTION",
+      "list_date": "2026-11-30"
+    }
+  ]
+}

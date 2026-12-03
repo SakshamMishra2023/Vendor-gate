@@ -1,0 +1,15 @@
+{
+  "status": "PENDING",
+  "internal_status": "UNDER_REVIEW",
+  "route": "human",
+  "required_reason_codes": [
+    "R-LIF-001"
+  ],
+  "forbidden_words": [
+    "tamper",
+    "delta",
+    "suspicious",
+    "fraud",
+    "R-LIF-"
+  ]
+}

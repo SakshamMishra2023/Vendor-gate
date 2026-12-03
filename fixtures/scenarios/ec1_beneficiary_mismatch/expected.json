@@ -1,0 +1,17 @@
+{
+  "status": "PENDING",
+  "internal_status": "UNDER_REVIEW",
+  "route": "human",
+  "required_reason_codes": [
+    "R-REC-002",
+    "R-REC-004",
+    "R-REC-005"
+  ],
+  "forbidden_words": [
+    "contradicted",
+    "cross-border",
+    "fraud",
+    "suspicious",
+    "R-REC-"
+  ]
+}

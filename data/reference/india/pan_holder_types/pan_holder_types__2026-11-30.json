@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "description": "Indian PAN 4th-character holder type table",
+    "date": "2026-11-30",
+    "origin": "hand-written"
+  },
+  "holder_types": {
+    "P": {"label": "Individual / Sole Proprietor", "compatible_entity_types": ["individual", "sole_proprietor"]},
+    "C": {"label": "Company", "compatible_entity_types": ["company", "corporation", "private_limited", "public_limited"]},
+    "H": {"label": "Hindu Undivided Family (HUF)", "compatible_entity_types": ["huf"]},
+    "F": {"label": "Firm / Partnership / LLP", "compatible_entity_types": ["partnership", "llp", "firm"]},
+    "A": {"label": "Association of Persons (AOP)", "compatible_entity_types": ["association", "aop"]},
+    "T": {"label": "Trust", "compatible_entity_types": ["trust"]},
+    "B": {"label": "Body of Individuals (BOI)", "compatible_entity_types": ["boi", "association"]},
+    "L": {"label": "Local Authority", "compatible_entity_types": ["local_authority", "government"]},
+    "J": {"label": "Artificial Juridical Person", "compatible_entity_types": ["artificial_juridical"]},
+    "G": {"label": "Government Agency", "compatible_entity_types": ["government"]}
+  }
+}

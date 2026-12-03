@@ -1,0 +1,70 @@
+pin_prefix,state,gst_code,circle,notes
+11,Delhi,07,Delhi,Exact 2-digit prefix
+12,Haryana,06,Haryana,Exact 2-digit prefix
+13,Haryana,06,Haryana,Exact 2-digit prefix
+14,Punjab,03,Punjab,Exact 2-digit prefix
+15,Punjab,03,Punjab,Exact 2-digit prefix
+16,Chandigarh,04,Punjab,160xxx is Chandigarh; 16xxxx overlaps Punjab
+17,Himachal Pradesh,02,Himachal Pradesh,Exact 2-digit prefix
+18,Jammu and Kashmir,01,Jammu and Kashmir,Exact 2-digit prefix
+19,Jammu and Kashmir,01,Jammu and Kashmir,Includes Ladakh (38) for 194xxx
+20,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+21,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+22,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+23,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+24,Uttar Pradesh,09,Uttar Pradesh,Includes parts of Uttarakhand (05)
+25,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+26,Uttar Pradesh,09,Uttar Pradesh,Includes parts of Uttarakhand (05)
+27,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+28,Uttar Pradesh,09,Uttar Pradesh,Exact 2-digit prefix
+30,Rajasthan,08,Rajasthan,Exact 2-digit prefix
+31,Rajasthan,08,Rajasthan,Exact 2-digit prefix
+32,Rajasthan,08,Rajasthan,Exact 2-digit prefix
+33,Rajasthan,08,Rajasthan,Exact 2-digit prefix
+34,Rajasthan,08,Rajasthan,Exact 2-digit prefix
+36,Gujarat,24,Gujarat,Exact 2-digit prefix
+37,Gujarat,24,Gujarat,Exact 2-digit prefix
+38,Gujarat,24,Gujarat,Exact 2-digit prefix
+39,Gujarat,24,Gujarat,Includes Dadra & Nagar Haveli and Daman & Diu (26)
+40,Maharashtra,27,Maharashtra,Includes Goa (30) for 403xxx
+41,Maharashtra,27,Maharashtra,Exact 2-digit prefix
+42,Maharashtra,27,Maharashtra,Exact 2-digit prefix
+43,Maharashtra,27,Maharashtra,Exact 2-digit prefix
+44,Maharashtra,27,Maharashtra,Exact 2-digit prefix
+45,Madhya Pradesh,23,Madhya Pradesh,Exact 2-digit prefix
+46,Madhya Pradesh,23,Madhya Pradesh,Exact 2-digit prefix
+47,Madhya Pradesh,23,Madhya Pradesh,Exact 2-digit prefix
+48,Madhya Pradesh,23,Madhya Pradesh,Exact 2-digit prefix
+49,Chhattisgarh,22,Chhattisgarh,Exact 2-digit prefix
+50,Telangana,36,Telangana,Exact 2-digit prefix
+51,Andhra Pradesh,37,Andhra Pradesh,Exact 2-digit prefix
+52,Andhra Pradesh,37,Andhra Pradesh,Exact 2-digit prefix
+53,Andhra Pradesh,37,Andhra Pradesh,Exact 2-digit prefix
+56,Karnataka,29,Karnataka,Exact 2-digit prefix
+57,Karnataka,29,Karnataka,Exact 2-digit prefix
+58,Karnataka,29,Karnataka,Exact 2-digit prefix
+59,Karnataka,29,Karnataka,Exact 2-digit prefix
+60,Tamil Nadu,33,Tamil Nadu,Includes Puducherry (34) for 605xxx
+61,Tamil Nadu,33,Tamil Nadu,Exact 2-digit prefix
+62,Tamil Nadu,33,Tamil Nadu,Exact 2-digit prefix
+63,Tamil Nadu,33,Tamil Nadu,Exact 2-digit prefix
+64,Tamil Nadu,33,Tamil Nadu,Exact 2-digit prefix
+67,Kerala,32,Kerala,Exact 2-digit prefix
+68,Kerala,32,Kerala,Includes Lakshadweep (31) for 682xxx
+69,Kerala,32,Kerala,Exact 2-digit prefix
+70,West Bengal,19,West Bengal,Exact 2-digit prefix
+71,West Bengal,19,West Bengal,Exact 2-digit prefix
+72,West Bengal,19,West Bengal,Exact 2-digit prefix
+73,West Bengal,19,West Bengal,Includes Sikkim (11) for 737xxx
+74,West Bengal,19,West Bengal,Includes Andaman & Nicobar (35) for 744xxx
+75,Odisha,21,Odisha,Exact 2-digit prefix
+76,Odisha,21,Odisha,Exact 2-digit prefix
+77,Odisha,21,Odisha,Exact 2-digit prefix
+78,Assam,18,Assam,Exact 2-digit prefix
+79,North Eastern,12|13|14|15|16|17,North Eastern,Shared prefix for NE states (AR/NL/MN/MZ/TR/ML)
+80,Bihar,10,Bihar,Exact 2-digit prefix
+81,Bihar,10,Bihar,Includes parts of Jharkhand (20)
+82,Jharkhand,20,Jharkhand,Exact 2-digit prefix
+83,Jharkhand,20,Jharkhand,Exact 2-digit prefix
+84,Bihar,10,Bihar,Exact 2-digit prefix
+85,Bihar,10,Bihar,Exact 2-digit prefix

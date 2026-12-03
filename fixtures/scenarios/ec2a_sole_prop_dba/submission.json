@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind US Inc",
+  "entity": {
+    "legal_name": "John A. Reyes",
+    "trade_name": "Sunrise Landscaping",
+    "entity_type": "sole_proprietor",
+    "country": "US",
+    "registered_address": {
+      "line1": "22 Oak Ave",
+      "city": "Austin",
+      "state": "TX",
+      "postal_code": "78701",
+      "country": "US"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "EIN",
+      "value": "74-3322110"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Sunrise Landscaping",
+    "bank_name": "Wells Fargo",
+    "account_number_or_iban": "3311224455",
+    "national_code": "021000021",
+    "bank_country": "US",
+    "currency": "USD",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "John A. Reyes",
+      "phone": "+15125550199"
+    },
+    "ap_contact": {
+      "email": "john@sunriselandscaping.example"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: vendorgate-app
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    metadata:
+      annotations:
+        # Crucial for persistent SSE streams: min 1 instance and disable CPU throttling outside requests
+        autoscaling.knative.dev/minScale: "1"
+        autoscaling.knative.dev/maxScale: "4"
+        run.googleapis.com/cpu-throttling: "false"
+        run.googleapis.com/execution-environment: gen2
+    spec:
+      containerConcurrency: 80
+      timeoutSeconds: 900
+      containers:
+        - image: gcr.io/PROJECT_ID/vendorgate:latest
+          ports:
+            - name: http1
+              containerPort: 8000
+          resources:
+            limits:
+              cpu: "2"
+              memory: 2Gi
+          env:
+            - name: APP_ENV
+              value: "production"
+            - name: LLM_MODE
+              value: "REPLAY"
+            - name: DATABASE_URL
+              valueFrom:
+                secretKeyRef:
+                  name: vendorgate-db-url
+                  key: latest
+            - name: GOOGLE_API_KEY_1
+              valueFrom:
+                secretKeyRef:
+                  name: google-api-key-1
+                  key: latest
+            - name: NVIDIA_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: nvidia-api-key
+                  key: latest
+            - name: GROQ_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: groq-api-key
+                  key: latest
+            - name: HMAC_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: vendorgate-hmac-key
+                  key: latest
+            - name: MAGIC_LINK_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: vendorgate-magic-link-secret
+                  key: latest

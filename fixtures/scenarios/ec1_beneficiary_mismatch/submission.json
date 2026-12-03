@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind Germany GmbH",
+  "entity": {
+    "legal_name": "Meridian Pr\u00e4zisionsteile GmbH",
+    "entity_type": "company",
+    "country": "DE",
+    "incorporation_number": "Amtsgericht Stuttgart HRB 778123",
+    "registered_address": {
+      "line1": "K\u00f6nigstr. 12",
+      "city": "Stuttgart",
+      "state": "BW",
+      "postal_code": "70173",
+      "country": "DE"
+    },
+    "website": "https://meridian-teile.example"
+  },
+  "tax": [
+    {
+      "scheme": "VAT_ID",
+      "value": "DE823456785"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Brandt Holdings Ltd",
+    "bank_name": "Swedbank LT",
+    "account_number_or_iban": "LT551000011101001099",
+    "swift_bic": "HABALT22XXX",
+    "bank_country": "LT",
+    "currency": "EUR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Stefan Richter",
+      "phone": "+49711123456"
+    },
+    "ap_contact": {
+      "email": "ap@meridian-teile.example"
+    }
+  }
+}

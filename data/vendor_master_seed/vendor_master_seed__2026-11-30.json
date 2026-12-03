@@ -1,0 +1,596 @@
+{
+  "metadata": {
+    "description": "30 synthetic seeded vendors (27 active across IN/US/DE, 3 previously rejected for FORGED_DOCUMENTS, SANCTIONS, INCOMPLETE_PAPERWORK)",
+    "date": "2026-11-30",
+    "origin": "generated",
+    "contains_personal_data": false,
+    "count": 30
+  },
+  "vendors": [
+    {
+      "vendor_id": "VND-REJ-001",
+      "case_ref": "VG-2026-0087",
+      "legal_name": "Zenith Trading Co",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "REJECTED",
+      "rejection_reason": "FORGED_DOCUMENTS",
+      "rejected_at": "2026-11-09T10:15:00Z",
+      "identifiers": {
+        "pan": "AAACZ4412M",
+        "gstin": "27AAACZ4412M1Z4",
+        "bank_account": "918273645501",
+        "ifsc": "HDFC0000123",
+        "phone": "+919820112233",
+        "email_domain": "zenithtrading-in.example",
+        "signatory": "Rajesh Kumar Menon",
+        "address": "Plot 44, MIDC Andheri East, Mumbai, Maharashtra 400093"
+      }
+    },
+    {
+      "vendor_id": "VND-REJ-002",
+      "case_ref": "VG-2026-0091",
+      "legal_name": "Vanguard Obsidian Metals Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "REJECTED",
+      "rejection_reason": "SANCTIONS",
+      "rejected_at": "2026-11-12T14:30:00Z",
+      "identifiers": {
+        "pan": "AAACV9999Z",
+        "gstin": "29AAACV9999Z1ZC",
+        "bank_account": "440011229988",
+        "ifsc": "ICIC0000047",
+        "phone": "+919845001122",
+        "email_domain": "obsidianmetals.example",
+        "signatory": "Vikramaditya R. Deshmukh",
+        "address": "18 Peenya Industrial Area, Bengaluru, Karnataka 560058"
+      }
+    },
+    {
+      "vendor_id": "VND-REJ-003",
+      "case_ref": "VG-2026-0095",
+      "legal_name": "Aravalli Fabrication Works",
+      "country": "IN",
+      "entity_type": "partnership",
+      "status": "REJECTED",
+      "rejection_reason": "INCOMPLETE_PAPERWORK",
+      "rejected_at": "2026-11-15T09:00:00Z",
+      "identifiers": {
+        "pan": "AABFA7721K",
+        "gstin": "08AABFA7721K1ZG",
+        "bank_account": "550022118833",
+        "ifsc": "SBIN0000656",
+        "phone": "+919829114455",
+        "email_domain": "aravallifab.example",
+        "signatory": "Suresh Chandra Sharma",
+        "address": "G-12 Vishwakarma Industrial Area, Jaipur, Rajasthan 302013"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-001",
+      "case_ref": "VG-2026-0101",
+      "legal_name": "Sahyadri Bearings Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AABCS1121D",
+        "gstin": "27AABCS1121D1Z1",
+        "bank_account": "309182730001",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000001",
+        "email_domain": "sahyadri-vendor.example",
+        "signatory": "Anil Kulkarni",
+        "address": "11 Industrial Estate, Pune, Maharashtra 411019"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-002",
+      "case_ref": "VG-2026-0102",
+      "legal_name": "Cauvery Fasteners Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AACCC2243F",
+        "gstin": "29AACCC2243F1ZZ",
+        "bank_account": "309182730002",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000002",
+        "email_domain": "cauvery-vendor.example",
+        "signatory": "Meera Nair",
+        "address": "12 Industrial Estate, Bengaluru, Karnataka 560001"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-003",
+      "case_ref": "VG-2026-0103",
+      "legal_name": "Narmada Polymers LLP",
+      "country": "IN",
+      "entity_type": "llp",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AABFN3354G",
+        "gstin": "24AABFN3354G1ZL",
+        "bank_account": "309182730003",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000003",
+        "email_domain": "narmada-vendor.example",
+        "signatory": "Hardik Patel",
+        "address": "13 Industrial Estate, Ahmedabad, Gujarat 380015"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-004",
+      "case_ref": "VG-2026-0104",
+      "legal_name": "Godavari Packaging Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACG4465H",
+        "gstin": "36AAACG4465H1ZM",
+        "bank_account": "309182730004",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000004",
+        "email_domain": "godavari-vendor.example",
+        "signatory": "Ramesh Reddy",
+        "address": "14 Industrial Estate, Hyderabad, Telangana 500032"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-005",
+      "case_ref": "VG-2026-0105",
+      "legal_name": "Yamuna Precision Gears Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACY5576J",
+        "gstin": "06AAACY5576J1ZW",
+        "bank_account": "309182730005",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000005",
+        "email_domain": "yamuna-vendor.example",
+        "signatory": "Neha Gupta",
+        "address": "15 Industrial Estate, Gurugram, Haryana 122001"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-006",
+      "case_ref": "VG-2026-0106",
+      "legal_name": "Tapti Industrial Valves Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACT6687K",
+        "gstin": "24AAACT6687K1ZV",
+        "bank_account": "309182730006",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000006",
+        "email_domain": "tapti-vendor.example",
+        "signatory": "Kiran Desai",
+        "address": "16 Industrial Estate, Surat, Gujarat 395003"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-007",
+      "case_ref": "VG-2026-0107",
+      "legal_name": "Chambal Logistics Services LLP",
+      "country": "IN",
+      "entity_type": "llp",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AABFC7798L",
+        "gstin": "07AABFC7798L1ZT",
+        "bank_account": "309182730007",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000007",
+        "email_domain": "chambal-vendor.example",
+        "signatory": "Deepak Verma",
+        "address": "17 Industrial Estate, New Delhi, Delhi 110020"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-008",
+      "case_ref": "VG-2026-0108",
+      "legal_name": "Tungabhadra Alloys Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACT8809M",
+        "gstin": "29AAACT8809M1ZP",
+        "bank_account": "309182730008",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000008",
+        "email_domain": "tungabhadra-vendor.example",
+        "signatory": "Prakash Joshi",
+        "address": "18 Industrial Estate, Hubballi, Karnataka 580020"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-009",
+      "case_ref": "VG-2026-0109",
+      "legal_name": "Hooghly Marine Supplies Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACH9910N",
+        "gstin": "19AAACH9910N1Z4",
+        "bank_account": "309182730009",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000009",
+        "email_domain": "hooghly-vendor.example",
+        "signatory": "Subrata Bose",
+        "address": "19 Industrial Estate, Kolkata, West Bengal 700001"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-010",
+      "case_ref": "VG-2026-0110",
+      "legal_name": "Vaigai Textile Components Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACV1021P",
+        "gstin": "33AAACV1021P1ZI",
+        "bank_account": "309182730010",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000010",
+        "email_domain": "vaigai-vendor.example",
+        "signatory": "Karthik Subramanian",
+        "address": "20 Industrial Estate, Coimbatore, Tamil Nadu 641018"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-011",
+      "case_ref": "VG-2026-0111",
+      "legal_name": "Mahanadi Electricals Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACM2132Q",
+        "gstin": "21AAACM2132Q1ZO",
+        "bank_account": "309182730011",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000011",
+        "email_domain": "mahanadi-vendor.example",
+        "signatory": "Smita Mohanty",
+        "address": "21 Industrial Estate, Bhubaneswar, Odisha 751001"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-012",
+      "case_ref": "VG-2026-0112",
+      "legal_name": "Satluj Auto Ancillaries Private Limited",
+      "country": "IN",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "pan": "AAACS3243R",
+        "gstin": "03AAACS3243R1Z8",
+        "bank_account": "309182730012",
+        "ifsc": "HDFC0000240",
+        "phone": "+919811000012",
+        "email_domain": "satluj-vendor.example",
+        "signatory": "Harpreet Gill",
+        "address": "22 Industrial Estate, Ludhiana, Punjab 141003"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-013",
+      "case_ref": "VG-2026-0113",
+      "legal_name": "Cascade Timber Millwork Inc.",
+      "country": "US",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "45-1234561",
+        "bank_account": "880044110001",
+        "aba": "021000018",
+        "phone": "+12065550001",
+        "email_domain": "cascade-supply.example",
+        "signatory": "Claire Bennett",
+        "address": "201 Commerce Blvd, Seattle, WA 98101"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-014",
+      "case_ref": "VG-2026-0114",
+      "legal_name": "Blue Ridge Hydraulics LLC",
+      "country": "US",
+      "entity_type": "llc",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "52-2345672",
+        "bank_account": "880044110002",
+        "aba": "021000021",
+        "phone": "+12065550002",
+        "email_domain": "blue-supply.example",
+        "signatory": "Marcus Vance",
+        "address": "202 Commerce Blvd, Charlotte, NC 28202"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-015",
+      "case_ref": "VG-2026-0115",
+      "legal_name": "Great Lakes Tool & Die Corp.",
+      "country": "US",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "38-3456783",
+        "bank_account": "880044110003",
+        "aba": "021000034",
+        "phone": "+12065550003",
+        "email_domain": "great-supply.example",
+        "signatory": "Thomas Kowalski",
+        "address": "203 Commerce Blvd, Detroit, MI 48201"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-016",
+      "case_ref": "VG-2026-0116",
+      "legal_name": "Sonoran Solar Fabrication LLC",
+      "country": "US",
+      "entity_type": "llc",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "86-4567894",
+        "bank_account": "880044110004",
+        "aba": "021000047",
+        "phone": "+12065550004",
+        "email_domain": "sonoran-supply.example",
+        "signatory": "Elena Morales",
+        "address": "204 Commerce Blvd, Phoenix, AZ 85004"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-017",
+      "case_ref": "VG-2026-0117",
+      "legal_name": "Heartland Grain Equipment Inc.",
+      "country": "US",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "42-5678905",
+        "bank_account": "880044110005",
+        "aba": "021000050",
+        "phone": "+12065550005",
+        "email_domain": "heartland-supply.example",
+        "signatory": "David Miller",
+        "address": "205 Commerce Blvd, Des Moines, IA 50309"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-018",
+      "case_ref": "VG-2026-0118",
+      "legal_name": "Chesapeake Marine Fittings LLC",
+      "country": "US",
+      "entity_type": "llc",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "54-6789016",
+        "bank_account": "880044110006",
+        "aba": "021000063",
+        "phone": "+12065550006",
+        "email_domain": "chesapeake-supply.example",
+        "signatory": "Hannah Brooks",
+        "address": "206 Commerce Blvd, Norfolk, VA 23510"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-019",
+      "case_ref": "VG-2026-0119",
+      "legal_name": "Redwood Precision Optics Inc.",
+      "country": "US",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "94-7890127",
+        "bank_account": "880044110007",
+        "aba": "021000076",
+        "phone": "+12065550007",
+        "email_domain": "redwood-supply.example",
+        "signatory": "Kevin Chen",
+        "address": "207 Commerce Blvd, San Jose, CA 95113"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-020",
+      "case_ref": "VG-2026-0120",
+      "legal_name": "Allegheny Steel Fasteners Corp.",
+      "country": "US",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "ein": "25-8901238",
+        "bank_account": "880044110008",
+        "aba": "021000089",
+        "phone": "+12065550008",
+        "email_domain": "allegheny-supply.example",
+        "signatory": "Patricia Novak",
+        "address": "208 Commerce Blvd, Pittsburgh, PA 15222"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-021",
+      "case_ref": "VG-2026-0121",
+      "legal_name": "Rheinland Sensorik GmbH",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE129845672",
+        "iban": "DE62370400440532013001",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000001",
+        "email_domain": "rheinland-werk.example",
+        "signatory": "Lukas Weber",
+        "address": "Industriestraße 11, 40213 Düsseldorf, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-022",
+      "case_ref": "VG-2026-0122",
+      "legal_name": "Isar Feinmechanik GmbH",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE234567893",
+        "iban": "DE35370400440532013002",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000002",
+        "email_domain": "isar-werk.example",
+        "signatory": "Katrin Bauer",
+        "address": "Industriestraße 12, 80331 München, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-023",
+      "case_ref": "VG-2026-0123",
+      "legal_name": "Elbe Maschinenbau AG",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE345678907",
+        "iban": "DE08370400440532013003",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000003",
+        "email_domain": "elbe-werk.example",
+        "signatory": "Stefan Richter",
+        "address": "Industriestraße 13, 20095 Hamburg, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-024",
+      "case_ref": "VG-2026-0124",
+      "legal_name": "Schwarzwald Optik GmbH",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE456789013",
+        "iban": "DE78370400440532013004",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000004",
+        "email_domain": "schwarzwald-werk.example",
+        "signatory": "Sabine Hoffmann",
+        "address": "Industriestraße 14, 79098 Freiburg, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-025",
+      "case_ref": "VG-2026-0125",
+      "legal_name": "Spree Elektronik UG",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE567890126",
+        "iban": "DE51370400440532013005",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000005",
+        "email_domain": "spree-werk.example",
+        "signatory": "Jonas Schäfer",
+        "address": "Industriestraße 15, 10117 Berlin, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-026",
+      "case_ref": "VG-2026-0126",
+      "legal_name": "Neckar Antriebstechnik GmbH",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE678901230",
+        "iban": "DE24370400440532013006",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000006",
+        "email_domain": "neckar-werk.example",
+        "signatory": "Andrea Müller",
+        "address": "Industriestraße 16, 70173 Stuttgart, Germany"
+      }
+    },
+    {
+      "vendor_id": "VND-ACT-027",
+      "case_ref": "VG-2026-0127",
+      "legal_name": "Mainfranken Metallguss GmbH",
+      "country": "DE",
+      "entity_type": "company",
+      "status": "ACTIVE",
+      "rejection_reason": null,
+      "rejected_at": null,
+      "identifiers": {
+        "vat_id": "DE789012340",
+        "iban": "DE94370400440532013007",
+        "bic": "COBADEFFXXX",
+        "phone": "+493020000007",
+        "email_domain": "mainfranken-werk.example",
+        "signatory": "Matthias Wagner",
+        "address": "Industriestraße 17, 97070 Würzburg, Germany"
+      }
+    }
+  ]
+}

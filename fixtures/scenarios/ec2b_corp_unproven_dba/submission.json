@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind US Inc",
+  "entity": {
+    "legal_name": "Orion Freight Solutions Inc.",
+    "trade_name": "Orion Express",
+    "entity_type": "company",
+    "country": "US",
+    "registered_address": {
+      "line1": "800 Market St",
+      "city": "Chicago",
+      "state": "IL",
+      "postal_code": "60607",
+      "country": "US"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "EIN",
+      "value": "36-7788991"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Orion Express",
+    "bank_name": "Bank of America",
+    "account_number_or_iban": "5544332211",
+    "national_code": "021000021",
+    "bank_country": "US",
+    "currency": "USD",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "David Miller",
+      "phone": "+13125550144"
+    },
+    "ap_contact": {
+      "email": "ap@orionfreight.example"
+    }
+  }
+}

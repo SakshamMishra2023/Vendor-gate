@@ -1,0 +1,25 @@
+# secrets and env
+.env
+*.pem
+# python / node
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+# local state
+*.sqlite3
+vendorgate.db
+storage/
+# large or private data (keep specimens and reference tracked unless huge)
+data/external/
+data/real_world_tests/
+data/stress_sets/
+data/**/*.zip
+models/**/*.onnx
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+!models/.gitkeep
+eval/results/*
+!eval/results/.gitkeep

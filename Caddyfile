@@ -1,0 +1,27 @@
+# Caddyfile for VendorGate
+# Reverse proxy with SSE streaming support (unbuffered proxying)
+
+:80 {
+    # Logging
+    log {
+        output stdout
+        format console
+    }
+
+    # Proxy all traffic to FastAPI backend
+    reverse_proxy app:8000 {
+        # Critical for Server-Sent Events: disable proxy response buffering
+        flush_interval -1
+
+        # Standard proxy headers
+        header_up Host {host}
+        header_up X-Real-IP {remote_host}
+        header_up X-Forwarded-For {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+
+        # Health checks
+        health_uri /api/health
+        health_interval 15s
+        health_timeout 3s
+    }
+}

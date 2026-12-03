@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "paying_entity": "Northwind India Pvt Ltd",
+  "entity": {
+    "legal_name": "Konkan Precision Drives Private Limited",
+    "entity_type": "company",
+    "country": "IN",
+    "incorporation_number": "U29100MH2017PTC223344",
+    "registered_address": {
+      "line1": "MIDC Chakan",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "postal_code": "410501",
+      "country": "IN"
+    }
+  },
+  "tax": [
+    {
+      "scheme": "GSTIN",
+      "value": "27AABPK1234F1Z8"
+    },
+    {
+      "scheme": "PAN",
+      "value": "AABCK1234F"
+    }
+  ],
+  "bank": {
+    "account_holder_name": "Konkan Precision Drives Private Limited",
+    "bank_name": "HDFC Bank",
+    "account_number_or_iban": "661122334455",
+    "national_code": "HDFC0000123",
+    "bank_country": "IN",
+    "currency": "INR",
+    "third_party_payee": false
+  },
+  "people": {
+    "authorized_signatory": {
+      "name": "Kiran Rao",
+      "phone": "+919822998877"
+    },
+    "ap_contact": {
+      "email": "ap@konkanprecision.example"
+    }
+  }
+}
